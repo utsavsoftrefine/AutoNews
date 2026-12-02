@@ -4,5 +4,6 @@ from email_pdf.email_the_pdf import send_mail
 
 
 articals = get_news()
-generate_news_pdf(articals)
-send_mail()
+report = generate_news_pdf(articals)
+print(f"Report saved to: {report}")
+send_mail(report)
